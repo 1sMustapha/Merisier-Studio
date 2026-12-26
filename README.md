@@ -1,91 +1,112 @@
 # Merisier Studio – Modélisation Merise
 
-## أوامر التثبيت والتشغيل
+**Merisier Studio** est un éditeur de modélisation Merise qui fonctionne entièrement dans le navigateur. Il permet de créer des modèles de données, de les transformer en tables et de générer un script SQL.
+
+## Commandes d'installation et de lancement
 
 ```bash
-# تثبيت المكتبات التي يحتاجها المشروع
+# Installer les bibliothèques nécessaires au projet
 npm install
 
-# تشغيل المشروع في وضع التطوير
+# Lancer le projet en mode développement
 npm run dev
 
-# بناء نسخة الإنتاج (ملف HTML واحد)
+# Construire la version de production (un seul fichier HTML)
 npm run build
 
-# معاينة نسخة الإنتاج
+# Prévisualiser la version de production
 npm run preview
 
-# تشغيل الاختبارات
+# Lancer les tests
 npm test
 ```
 
-يتطلب المشروع Node.js (الإصدار 18 أو أحدث).
+Le projet demande Node.js (version 18 ou plus récente).
 
-## معلومات المشروع
+## Aperçu du projet
 
-**Merisier Studio** هو محرر نمذجة Merise يعمل بالكامل في المتصفح. يساعد على إنشاء مخططات البيانات ثم تحويلها إلى جداول وقواعد بيانات.
+### Dictionnaire de données
 
-- التقنيات: TypeScript (صارم)، React، Vite، `@xyflow/react`، Zustand، CSS عادي.
-- البناء يُنتج ملف `dist/index.html` واحداً يحتوي كل شيء (HTML وCSS وJavaScript)، فيعمل دون اتصال بالإنترنت.
-- الواجهة متوفرة بثلاث لغات: الفرنسية، العربية (من اليمين إلى اليسار)، الإنجليزية.
-- يوجد وضعان للألوان: فاتح وداكن.
-- المشروع يحفظ العمل تلقائياً في متصفح المستخدم (`localStorage`).
+![Dictionnaire de données](screenshots/dictionnaire.webp)
 
-## دور المشروع
+### Modèle Conceptuel de Données (MCD)
 
-المشروع هو أداة نمذجة لقواعد البيانات وفق منهجية Merise:
+![MCD en thème clair](screenshots/mcd.webp)
 
-1. يرسم المستخدم المخطط المفاهيمي للبيانات (MCD).
-2. يحوّل التطبيق المخطط إلى المخطط المنطقي (MLD) تلقائياً.
-3. يولّد التطبيق سكربت SQL من الجداول.
-4. يمكن تصدير المشروع وطباعته ومشاركته.
+![MCD en thème sombre](screenshots/mcd-sombre.webp)
 
-## المميزات
+### Modèle Logique de Données (MLD)
 
-### المخطط المفاهيمي (MCD)
+![MLD](screenshots/mld.webp)
 
-- إضافة الكيانات والعلاقات (الجمعيات) والسمات.
-- تحديد نوع كل سمة (معرّف، عادي، ...) وطولها وصيغتها.
-- ربط الكيانات بالعلاقات وتحديد الأبعاد (cardinalités).
-- تحريك العناصر وتغيير حجمها، مع التكبير والتصغير والتمرير.
-- شريط أدوات جانبي للإضافة والحذف والتراجع.
+### Génération SQL
 
-### المخطط المنطقي (MLD)
+![Page SQL](screenshots/sql.webp)
 
-- تحويل تلقائي من MCD إلى جداول.
-- عرض الجداول مع أعمدتها ومفاتيحها (المفتاح الأساسي والأجنبي).
-- رسم الروابط بين الجداول.
+## Informations sur le projet
 
-### التوليد والتصدير
+- Technologies : TypeScript (strict), React, Vite, `@xyflow/react`, Zustand, CSS simple.
+- La construction produit un seul fichier `dist/index.html` qui contient tout (HTML, CSS et JavaScript). L'application fonctionne donc sans connexion Internet.
+- L'interface est disponible en trois langues : français, arabe (de droite à gauche) et anglais.
+- Deux thèmes de couleurs sont disponibles : clair et sombre.
+- Le projet enregistre le travail automatiquement dans le navigateur de l'utilisateur (`localStorage`).
 
-- توليد سكربت SQL يشمل `CREATE TABLE` والمفاتيح والعلاقات.
-- قاموس البيانات: عرضه وتصديره وطباعته.
-- حفظ المشروع وفتحه بملف `.mcd`.
-- استيراد ملفات `.mcd` القديمة.
-- تصدير المخططات بصيغة PNG وPDF، وطباعتها.
+## Rôle du projet
 
-### تجربة الاستخدام
+Le projet est un outil de modélisation de bases de données selon la méthode Merise :
 
-- تصميم متجاوب للهاتف والجهاز اللوحي والكمبيوتر.
-- على الكمبيوتر: أسهم تمرير ثابتة في شريط الخصائص لتصفح العناصر.
-- على الأجهزة اللمسية: التمرير بالسحب.
-- تنبيه قبل حذف عمل غير محفوظ.
+1. L'utilisateur dessine le Modèle Conceptuel de Données (MCD).
+2. L'application transforme le MCD en Modèle Logique de Données (MLD) automatiquement.
+3. L'application génère un script SQL à partir des tables.
+4. L'utilisateur peut exporter, imprimer et partager le projet.
 
-## بنية المشروع
+## Fonctionnalités
+
+### Modèle Conceptuel de Données (MCD)
+
+- Ajouter des entités, des associations et des attributs.
+- Définir le type de chaque attribut (identifiant, simple, ...), sa taille et sa formule.
+- Relier les entités aux associations et définir les cardinalités.
+- Déplacer et redimensionner les éléments, avec zoom et défilement.
+- Barre d'outils latérale pour ajouter, supprimer et annuler.
+
+### Modèle Logique de Données (MLD)
+
+- Transformation automatique du MCD en tables.
+- Affichage des tables avec leurs colonnes et leurs clés (clé primaire et clé étrangère).
+- Dessin des liens entre les tables.
+
+### Génération et export
+
+- Génération d'un script SQL avec `CREATE TABLE`, les clés et les relations.
+- Dictionnaire de données : affichage, export et impression.
+- Enregistrement et ouverture du projet avec un fichier `.mcd`.
+- Import des anciens fichiers `.mcd`.
+- Export des modèles en PNG et en PDF, et impression.
+
+### Confort d'utilisation
+
+- Interface adaptée au téléphone, à la tablette et à l'ordinateur.
+- Sur ordinateur : flèches de défilement fixes dans la barre de propriétés pour parcourir les éléments.
+- Sur appareils tactiles : défilement par glissement.
+- Avertissement avant de supprimer un travail non enregistré.
+
+## Structure du projet
 
 ```text
 .
-├── index.html            صفحة التطبيق
-├── package.json          المكتبات والأوامر
-├── vite.config.ts        إعدادات Vite
-├── tsconfig.json         إعدادات TypeScript
-├── scripts/              سكربتات توليد CSS وبيانات الترجمة
+├── index.html            page de l'application
+├── package.json          bibliothèques et commandes
+├── vite.config.ts        configuration de Vite
+├── tsconfig.json         configuration de TypeScript
+├── scripts/              scripts de génération du CSS et des traductions
+├── screenshots/          images de l'aperçu du projet
 ├── src/
-│   ├── App.tsx           الهيكل العام للواجهة
-│   ├── components/       مكونات الواجهة (شريط الأدوات، المخططات، الحوارات...)
-│   ├── lib/              المنطق: MCD، MLD، SQL، التصدير، الترجمة، الرسم
-│   ├── store/            إدارة الحالة (Zustand)
-│   ├── styles.css        التنسيقات المضافة
-│   └── source.css        التنسيقات الأصلية
-└── tests/                اختبارات التطابق
+│   ├── App.tsx           structure générale de l'interface
+│   ├── components/       composants de l'interface (barre d'outils, modèles, boîtes de dialogue...)
+│   ├── lib/              logique : MCD, MLD, SQL, export, traduction, rendu
+│   ├── store/            gestion de l'état (Zustand)
+│   ├── styles.css        styles ajoutés
+│   └── source.css        styles d'origine
+└── tests/                tests de parité
 ```
