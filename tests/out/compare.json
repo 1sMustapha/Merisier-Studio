@@ -1,0 +1,96 @@
+{
+  "diffs": [
+    {
+      "combo": "360-fr-light",
+      "problems": [
+        "node0: src=167,476,29,14(Clientid) app=167,474,29,14(Clientid)",
+        "node1: src=259,507,29,14(Commandenom) app=259,505,29,14(Commandenom)",
+        "node2: src=211,494,32,9(ASSOCIATION) app=211,492,32,9(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "360-ar-light",
+      "problems": [
+        "node0: src=167,476,29,14(Clientid) app=167,474,29,14(Clientid)",
+        "node1: src=259,507,29,14(Commandenom) app=259,505,29,14(Commandenom)",
+        "node2: src=211,494,32,9(ASSOCIATION) app=211,492,32,9(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "360-ar-dark",
+      "problems": [
+        "node0: src=167,476,29,14(Clientid) app=167,474,29,14(Clientid)",
+        "node1: src=259,507,29,14(Commandenom) app=259,505,29,14(Commandenom)",
+        "node2: src=211,494,32,9(ASSOCIATION) app=211,492,32,9(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "360-en-light",
+      "problems": [
+        "node0: src=167,476,29,14(Clientid) app=167,474,29,14(Clientid)",
+        "node1: src=259,507,29,14(Commandenom) app=259,505,29,14(Commandenom)",
+        "node2: src=211,494,32,9(ASSOCIATION) app=211,492,32,9(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "390-fr-dark",
+      "problems": [
+        "node0: src=180,497,31,15(Clientid) app=180,495,31,15(Clientid)",
+        "node1: src=281,532,31,15(Commandenom) app=281,530,31,15(Commandenom)",
+        "node2: src=229,517,34,10(ASSOCIATION) app=229,515,34,10(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "390-ar-light",
+      "problems": [
+        "node0: src=180,497,31,15(Clientid) app=180,495,31,15(Clientid)",
+        "node1: src=281,532,31,15(Commandenom) app=281,530,31,15(Commandenom)",
+        "node2: src=229,517,34,10(ASSOCIATION) app=229,515,34,10(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "390-ar-dark",
+      "problems": [
+        "node0: src=180,497,31,15(Clientid) app=180,495,31,15(Clientid)",
+        "node1: src=281,532,31,15(Commandenom) app=281,530,31,15(Commandenom)",
+        "node2: src=229,517,34,10(ASSOCIATION) app=229,515,34,10(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "820-en-dark",
+      "problems": [
+        "node0: src=377,656,68,34(Clientid) app=377,654,68,34(Clientid)",
+        "node1: src=596,731,68,34(Commandenom) app=596,729,68,34(Commandenom)",
+        "node2: src=483,700,75,21(ASSOCIATION) app=483,698,75,21(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "1366-fr-light",
+      "problems": [
+        "page.w: src=879.4 app=873.9",
+        "node0: src=689,419,78,38(Clientid) app=689,417,78,38(Clientid)",
+        "node1: src=940,505,78,38(Commandenom) app=939,503,78,38(Commandenom)",
+        "node2: src=810,469,86,24(ASSOCIATION) app=810,467,86,24(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "1366-en-light",
+      "problems": [
+        "page.w: src=879.4 app=873.9",
+        "node0: src=689,419,78,38(Clientid) app=689,417,78,38(Clientid)",
+        "node1: src=940,505,78,38(Commandenom) app=939,503,78,38(Commandenom)",
+        "node2: src=810,469,86,24(ASSOCIATION) app=810,467,86,24(ASSOCIATION)"
+      ]
+    },
+    {
+      "combo": "1600-ar-light",
+      "problems": [
+        "page.w: src=1060.4 app=1055",
+        "node0: src=710,481,94,46(Clientid) app=710,479,94,46(Clientid)",
+        "node1: src=1013,585,94,46(Commandenom) app=1011,583,94,46(Commandenom)",
+        "node2: src=856,542,104,29(ASSOCIATION) app=856,539,103,29(ASSOCIATION)"
+      ]
+    }
+  ],
+  "pageErrors": []
+}
